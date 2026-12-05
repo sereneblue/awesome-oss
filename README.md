@@ -126,6 +126,8 @@ editing of user keystrokes<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/Avaiga/taipy)
 - [Telert](https://github.com/navig-me/telert) - CLI / Python util for command completion and system event alerts.<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/navig-me/telert/)[![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://buymeacoffee.com/mihirk)
+- [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - open-source Model Context Protocol server, 8-client CLI configurator, and live verified career-portal job & stated-salary API bridge<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/Tivrin/tivrin-mcp-server)
 - [Tolgee](https://tolgee.io) - developer & translator friendly localization platform<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/tolgee/tolgee-platform/blob/main/CONTRIBUTING.md) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://github.com/sponsors/tolgee)
 - [Trench](https://www.trench.dev) - open-source analytics infrastructure for tracking events, page views, and more.<br/>
