@@ -458,6 +458,8 @@ editing of user keystrokes<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://coralproject.net/developers/)
 - [WeeChat](https://weechat.org/) - fast, light and extensible chat client<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://weechat.org/dev/support/) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://weechat.org/about/donate/)
+- [Emojery](https://emojery.app) - emoji reactions beside the Like buttons of websites, with public recountable counts<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/khasky/emojery) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://emojery.app/donate)
 
 ### Text Editors
 
