@@ -95,6 +95,8 @@ You don't have to be a developer to contribute to your favorite open source proj
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://git-scm.com/community) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://git-scm.com/sfc)
 - [GitLab](https://gitlab.com) - web-based Git repository manager with wiki and issue tracking features<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/gitlabhq/gitlabhq) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://about.gitlab.com/about/)
+- [GitMetrics](https://gitmetrics.pro) - Local dashboard for your GitHub repositories: stars, traffic beyond 14 days, commits, pull requests and Actions.<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/JeanExtreme002/GitMetrics/blob/main/CONTRIBUTING.md) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://github.com/sponsors/JeanExtreme002)
 - [GoCodeo](https://github.com/jatingarg619/saas-builder) - A CLI-first open-source AI tool for building full-stack apps in minutes.<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/jatingarg619/saas-builder) 
 - [Hook0](https://www.hook0.com/) - webhooks-as-a-service (WaaS) for SaaS developers<br/>
