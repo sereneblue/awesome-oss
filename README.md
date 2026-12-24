@@ -419,6 +419,8 @@ editing of user keystrokes<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/tykTechnologies/tyk)
 - [VeraCrypt](https://www.veracrypt.fr/en/Home.html) - disk encryption software for Windows, Mac OSX and Linux<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/veracrypt/VeraCrypt) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://www.veracrypt.fr/en/Donation.html)
+- [Word Atlas](https://0xlei.tech/words/) - open-source illustrated English & IELTS vocabulary explorer and CC BY 4.0 dataset of 7,298 words with FSRS-6 spaced repetition<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/designfuchen/word-atlas)
 - [Yacy](https://yacy.net/en/index.html) - P2P Search Engine<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://yacy.net/en/Join.html) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://yacy.net/en/index.html)
 - [ZoneMinder](https://www.zoneminder.com/) - state-of-the-art video surveillance software system<br/>
