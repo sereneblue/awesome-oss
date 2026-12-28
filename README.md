@@ -69,6 +69,8 @@ You don't have to be a developer to contribute to your favorite open source proj
 
 ### Developer Tools
 
+- [Alook](https://alook.ai) - open-source multiplayer team and community chat workspace connecting humans and local coding agents in shared rooms<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/alookai/alook)
 - [Ansible](https://www.ansible.com/) - radically simple IT automation platform<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://docs.ansible.com/ansible/latest/community.html)
 - [Bifrost by Maxim AI](https://www.getmaxim.ai/bifrost/) - Bifrost is a high-performance LLM gateway that connects 1000+ models through a single API interface with extremely high throughput. 40x faster than Litellm. <br/>
