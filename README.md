@@ -56,6 +56,8 @@ You don't have to be a developer to contribute to your favorite open source proj
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](http://etherpad.org/#contribute) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](http://etherpad.org/#contribute)
 - [Evince](https://wiki.gnome.org/Apps/Evince) - document viewer for multiple document formats<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/GNOME/evince) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://www.gnome.org/support-gnome/donate/)
+- [Folio](https://foliowiki.online) - self-hosted team wiki where every page is a Markdown file in Git; edited together in the browser, and AI agents read and update pages over a built-in MCP server<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/evergreen-it-dev/folio/blob/main/CONTRIBUTING.md)
 - [LibreOffice](https://www.libreoffice.org/) - office suite<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://www.libreoffice.org/community/get-involved/) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://www.libreoffice.org/donate/)
 - [Okular](https://okular.kde.org/) - universal document viewer<br/>
