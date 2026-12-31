@@ -123,7 +123,7 @@ editing of user keystrokes<br/>
 - [Node-RED](https://nodered.org/) - programming tool for wiring together hardware devices, APIs and online services in new and interesting ways<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/node-red/node-red/blob/master/CONTRIBUTING.md)
 - [Ohmyzsh](https://ohmyz.sh/) - an open source, community-driven framework for managaing your Zsh configurations<br/>
-[![Contribute](https://github.com/ohmyzsh/ohmyzsh/blob/master/CONTRIBUTING.md)](https://github.com/sponsors/ohmyzsh)
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/ohmyzsh/ohmyzsh/blob/master/CONTRIBUTING.md) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://github.com/sponsors/ohmyzsh)
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - records a coding agent's session and replays it back to the agent with no model called<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/Continuum-AI-Corp/OrcaReplay/blob/main/CONTRIBUTING.md)
 - [Orchestrator](https://orchestrator.inc) - desktop app that runs many AI coding agents (Claude Code, Codex, Cursor and more) in parallel git worktrees and tracks every PR through CI and review<br/>
