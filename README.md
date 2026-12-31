@@ -101,6 +101,8 @@ You don't have to be a developer to contribute to your favorite open source proj
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/gitlabhq/gitlabhq) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://about.gitlab.com/about/)
 - [GoCodeo](https://github.com/jatingarg619/saas-builder) - A CLI-first open-source AI tool for building full-stack apps in minutes.<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/jatingarg619/saas-builder) 
+- [GoModel](https://github.com/ENTERPILOT/GoModel) - self-hosted AI gateway written in Go with OpenAI-, Anthropic- and Gemini-compatible APIs<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/ENTERPILOT/GoModel/blob/main/CONTRIBUTING.md)
 - [Hook0](https://www.hook0.com/) - webhooks-as-a-service (WaaS) for SaaS developers<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/Hook0/hook0/blob/master/contributing.md)
 - [Just Dashboard](https://just-dashboard.com/) - self-hosted Linux server control panel for Git deployments, Docker, databases and backups<br/>
