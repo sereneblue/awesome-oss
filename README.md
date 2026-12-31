@@ -56,6 +56,8 @@ You don't have to be a developer to contribute to your favorite open source proj
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](http://etherpad.org/#contribute) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](http://etherpad.org/#contribute)
 - [Evince](https://wiki.gnome.org/Apps/Evince) - document viewer for multiple document formats<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/GNOME/evince) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://www.gnome.org/support-gnome/donate/)
+- [Folio](https://foliowiki.online) - self-hosted team wiki where every page is a Markdown file in Git; edited together in the browser, and AI agents read and update pages over a built-in MCP server<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/evergreen-it-dev/folio/blob/main/CONTRIBUTING.md)
 - [LibreOffice](https://www.libreoffice.org/) - office suite<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://www.libreoffice.org/community/get-involved/) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://www.libreoffice.org/donate/)
 - [Okular](https://okular.kde.org/) - universal document viewer<br/>
@@ -69,12 +71,18 @@ You don't have to be a developer to contribute to your favorite open source proj
 
 ### Developer Tools
 
+- [Alook](https://alook.ai) - open-source multiplayer team and community chat workspace connecting humans and local coding agents in shared rooms<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/alookai/alook)
 - [Ansible](https://www.ansible.com/) - radically simple IT automation platform<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://docs.ansible.com/ansible/latest/community.html)
 - [Bifrost by Maxim AI](https://www.getmaxim.ai/bifrost/) - Bifrost is a high-performance LLM gateway that connects 1000+ models through a single API interface with extremely high throughput. 40x faster than Litellm. <br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/maximhq/bifrost)
+- [CodeNomad](https://neuralnomadsai.org) - open-source native Rust/Rune workspace for OpenCode V2 (zero Electron) with parallel Git worktree sessions, recursive multi-agent Missions, and encrypted mobile remote control<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/NeuralNomadsAI/CodeNomad/blob/main/CONTRIBUTING.md)
 - [ConEmu](https://conemu.github.io/) - free and open-source tabbed terminal emulator for Windows<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://conemu.github.io/en/Source.html) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://conemu.github.io/donate.html)
+- [Cortex](https://cortexdocs.dev/) - open-source toolkit for generating interactive API documentation, typed SDKs, and MCP servers from API specifications<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/cortex-docs/cortex/blob/main/CONTRIBUTING.md)
 - [Daytona](https://www.daytona.io/) - The Open Source Dev Environment Manager<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/daytonaio/daytona)
 - [DEM](https://github.com/axem-solutions/dem) - Containerized Development Environment Manager for Embedded Development <br/>
@@ -83,6 +91,8 @@ You don't have to be a developer to contribute to your favorite open source proj
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/ddosify/ddosify/blob/master/CONTRIBUTING.md)
 - [Dorothy](https://dorothyai.app) - desktop app to orchestrate multiple AI CLI agents (Claude Code, Codex, Gemini) with automations and Kanban management<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/Charlie85270/Dorothy)
+- [Orkas](https://orkas.ai/?source=gh_sereneoss) - Open-source desktop workspace for coordinating AI agents on local project files, research, documents, and code.<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/Orkas-AI/Orkas)
 - [Flutter](https://flutter.io/) - mobile app SDK to help developers and designers build modern mobile apps for iOS and Android<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/flutter/flutter/blob/master/CONTRIBUTING.md)
 - [Fossil](https://www.fossil-scm.org/) - simple, high-reliability, distributed software configuration management system<br/>
@@ -97,9 +107,13 @@ You don't have to be a developer to contribute to your favorite open source proj
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/gitlabhq/gitlabhq) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://about.gitlab.com/about/)
 - [GoCodeo](https://github.com/jatingarg619/saas-builder) - A CLI-first open-source AI tool for building full-stack apps in minutes.<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/jatingarg619/saas-builder) 
+- [GoModel](https://github.com/ENTERPILOT/GoModel) - self-hosted AI gateway written in Go with OpenAI-, Anthropic- and Gemini-compatible APIs<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/ENTERPILOT/GoModel/blob/main/CONTRIBUTING.md)
 - [Hook0](https://www.hook0.com/) - webhooks-as-a-service (WaaS) for SaaS developers<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/Hook0/hook0/blob/master/contributing.md)
-- [Manifest](https://manifest.build/) - Open-source Backend-as-a-Service that enables developers to create backends effortlessly.<br/>
+- [Just Dashboard](https://just-dashboard.com/) - self-hosted Linux server control panel for Git deployments, Docker, databases and backups<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/JustDashboard/Just-Dashboard/blob/main/CONTRIBUTING.md)
+- [Manifest](https://manifest.build/) - self-hosted LLM gateway for AI agents and apps, with routing, fallbacks and cost tracking<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/mnfst/manifest/discussions/categories/feature-request)
 - [Markstream](https://markstream.simonhe.me/) - multi-framework streaming Markdown renderer for AI chat interfaces<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/Simon-He95/markstream-vue/blob/main/CONTRIBUTING.md)
@@ -110,6 +124,8 @@ editing of user keystrokes<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/node-red/node-red/blob/master/CONTRIBUTING.md)
 - [Ohmyzsh](https://ohmyz.sh/) - an open source, community-driven framework for managaing your Zsh configurations<br/>
 [![Contribute](https://github.com/ohmyzsh/ohmyzsh/blob/master/CONTRIBUTING.md)](https://github.com/sponsors/ohmyzsh)
+- [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - records a coding agent's session and replays it back to the agent with no model called<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/Continuum-AI-Corp/OrcaReplay/blob/main/CONTRIBUTING.md)
 - [Orchestrator](https://orchestrator.inc) - desktop app that runs many AI coding agents (Claude Code, Codex, Cursor and more) in parallel git worktrees and tracks every PR through CI and review<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/OrchestratorInc/agent-orchestrator/blob/main/CONTRIBUTING.md)
 - [Pixeleye](https://pixeleye.io/home/) - visual review & testing platform for catching UI bugs<br/>
@@ -421,6 +437,8 @@ editing of user keystrokes<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/tykTechnologies/tyk)
 - [VeraCrypt](https://www.veracrypt.fr/en/Home.html) - disk encryption software for Windows, Mac OSX and Linux<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/veracrypt/VeraCrypt) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://www.veracrypt.fr/en/Donation.html)
+- [WinAppMigrator](https://winappmigrator.com/) - turns an installed Windows app into one installer you can run on another PC, for when the original setup file is gone<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/RandyNorthrup/WinAppMigrator/blob/main/CONTRIBUTING.md)
 - [Yacy](https://yacy.net/en/index.html) - P2P Search Engine<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://yacy.net/en/Join.html) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://yacy.net/en/index.html)
 - [ZoneMinder](https://www.zoneminder.com/) - state-of-the-art video surveillance software system<br/>
@@ -490,6 +508,8 @@ editing of user keystrokes<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/mean00/avidemux2)
 - [HandBrake](https://handbrake.fr/) - a GPL-licensed, multiplatform, multithreaded video transcoder<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/HandBrake/HandBrake)
+- [HyperFrames](https://github.com/heygen-com/hyperframes) - an AI video editor and framework that renders HTML, CSS and JavaScript to MP4, from a CLI or from AI coding agents<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/heygen-com/hyperframes/blob/main/CONTRIBUTING.md)
 - [Kdenlive](https://kdenlive.org/) - a video editing software based on the MLT Framework, KDE and Qt<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://community.kde.org/Kdenlive/Development) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://www.kde.org/applications/multimedia/kdenlive/)
 - [Open Broadcaster Software](https://obsproject.com/) - streaming and recording program maintained by the OBS Project<br/>
