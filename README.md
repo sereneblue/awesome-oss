@@ -439,6 +439,8 @@ editing of user keystrokes<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/veracrypt/VeraCrypt) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://www.veracrypt.fr/en/Donation.html)
 - [WinAppMigrator](https://winappmigrator.com/) - turns an installed Windows app into one installer you can run on another PC, for when the original setup file is gone<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/RandyNorthrup/WinAppMigrator/blob/main/CONTRIBUTING.md)
+- [Word Atlas](https://0xlei.tech/words/) - open-source illustrated English & IELTS vocabulary explorer and CC BY 4.0 dataset of 7,298 words with FSRS-6 spaced repetition<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/designfuchen/word-atlas)
 - [Yacy](https://yacy.net/en/index.html) - P2P Search Engine<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://yacy.net/en/Join.html) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://yacy.net/en/index.html)
 - [ZoneMinder](https://www.zoneminder.com/) - state-of-the-art video surveillance software system<br/>
