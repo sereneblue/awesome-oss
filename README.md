@@ -239,6 +239,8 @@ editing of user keystrokes<br/>
 
 - [Cyberduck](https://cyberduck.io) - client for FTP and SFTP, WebDAV, and cloud storage<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://trac.cyberduck.io/) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://cyberduck.io/donate/)
+- [Faro](https://faroapp.dev) - client for SFTP, FTP, SSH, S3, WebDAV and cloud storage on Windows, macOS and Linux<br/>
+[![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://github.com/jhd3197/Faro/blob/main/CONTRIBUTING.md) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://buymeacoffee.com/jhd3197)
 - [FileZilla](https://filezilla-project.org/) - cross-platform FTP application<br/>
 [![Contribute](https://cdn.rawgit.com/sereneblue/awesome-oss/master/contribute.svg)](https://filezilla-project.org/support.php) [![Donate](https://cdn.rawgit.com/sereneblue/awesome-oss/master/donate.svg)](https://filezilla-project.org/donate.php)
 - [WinSCP](https://winscp.net/eng/index.php) - SFTP, FTP, WebDAV and SCP client for Microsoft Windows<br/>
